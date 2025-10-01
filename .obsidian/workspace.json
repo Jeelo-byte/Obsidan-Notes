@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "bd3610d4a0db158f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e965dce420c38572",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "27e3bf2ecbfcba3d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "001/1.1 - The Power of Economic Analysis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.1 - The Power of Economic Analysis"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cb8fb2a6e9cc029b",
+    "type": "split",
+    "children": [
+      {
+        "id": "456f144ccd429914",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "443aaac598a3a39f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d4fa8a4f73d40413",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "cei",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3a3735b6514bab4d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 358.5
+  },
+  "right": {
+    "id": "bfc3cfdcad2fbba0",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f5721c18526ef25",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ace194f61560b2f0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "020/20.2 - Optimizing Consumption Choices.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 20.2 - Optimizing Consumption Choices"
+            }
+          },
+          {
+            "id": "a3ea10366a5a5fdc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "020/20.2 - Optimizing Consumption Choices.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 20.2 - Optimizing Consumption Choices"
+            }
+          },
+          {
+            "id": "387ae66781f4386e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "91ba6a744fecc140",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "020/20.2 - Optimizing Consumption Choices.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 20.2 - Optimizing Consumption Choices"
+            }
+          },
+          {
+            "id": "29e5bf19a43d6b60",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "audio-recorder:Start/stop recording": false,
+      "markdown-importer:Open format converter": false,
+      "obsidian-git:Open Git source control": false,
+      "webpage-html-export:Export as HTML": false
+    }
+  },
+  "active": "27e3bf2ecbfcba3d",
+  "lastOpenFiles": [
+    "001/1.1 - The Power of Economic Analysis.md",
+    "001/001 - The Nature of Economics Overview.md",
+    "000 - Economics Today Global Overview.md",
+    "031/31.2 - Arguments against Free Trade.md",
+    "031/31.3 - Ways to Restrict Foreign Trade.md",
+    "031/31.1 - Why We Trade - Comparative Advantage and Mutual Gains from Exchange.md",
+    "005/5.1 - Market Failures and Externalities.md",
+    "027/27.3 - Regulating Nonmonopolistic Industries.md",
+    "027/27.4 - Incentives and Costs of Regulation.md",
+    "028/28.3 - Labor Demand of a Monopolist and Overall Input Utilization.md",
+    "028/28.1 - The Demand for Labor in a Perfectly Competitive Labor Market.md",
+    "028/28.2 - Wage Determination in a Perfectly Competitive Labor Market.md",
+    "004/4.4 - Price Ceilings.md",
+    "004/4.3 - The Rationing Function of Prices.md",
+    "020/20.1 - Utility Theory.md",
+    "020/020 - Consumer Choice Overview.md",
+    "021/021 - Rents, Profits, and the Financial Environment of Business Overview.md",
+    "019/19.5 - Price Elasticity of Supply.md",
+    "019/19.2 - Elasticity and Total Revenues.md",
+    "019/19.3 - Determinants of the Price Elasticity of Demand.md",
+    "019/19.1 - Price Elasticity.md",
+    "019/19.4 - Cross Price and Income Elasticities of Demand.md",
+    "019/019 - Demand and Supply Elasticity Overview.md",
+    "003/3.2 - Shifts in Demand.md",
+    "002/2.1 - Scarcity.md",
+    "026/26.1 - Oligopoly.md",
+    "028/Pasted image 20250916143031.png",
+    "027/Pasted image 20250916142539.png",
+    "024/Pasted image 20250916141701.png",
+    "024/Pasted image 20250916141420.png",
+    "031",
+    "028",
+    "027",
+    "026",
+    "025",
+    "024",
+    "023",
+    "022",
+    "021",
+    "020"
+  ]
+}
